@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --wiki-blue: #3366cc;
+  --wiki-blue-hover: #2a4b8d;
+  --wiki-border: #a2a9b1;
+  --wiki-bg: #f8f9fa;
+  --wiki-header-bg: #eaecf0;
+  --wiki-content-bg: #ffffff;
+  --wiki-text: #202122;
+  --wiki-text-light: #54595d;
+  --wiki-link: #3366cc;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Malgun Gothic", "맑은 고딕", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--wiki-text);
+  background: var(--wiki-bg);
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: var(--wiki-link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
 }

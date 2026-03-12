@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Center dot -->
+  <circle cx="50" cy="50" r="4" fill="#1a1a1a"/>
+
+  <!-- Radiating lines with dots at endpoints -->
+  <!-- Top -->
+  <line x1="50" y1="50" x2="50" y2="8" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="50" cy="6" r="5" fill="#1a1a1a"/>
+
+  <!-- Top-right 1 -->
+  <line x1="50" y1="50" x2="77" y2="14" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="78" cy="12" r="5" fill="#1a1a1a"/>
+
+  <!-- Right-top -->
+  <line x1="50" y1="50" x2="90" y2="30" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="91" cy="28" r="5" fill="#1a1a1a"/>
+
+  <!-- Right -->
+  <line x1="50" y1="50" x2="92" y2="50" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="94" cy="50" r="5" fill="#1a1a1a"/>
+
+  <!-- Right-bottom -->
+  <line x1="50" y1="50" x2="90" y2="70" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="91" cy="72" r="5" fill="#1a1a1a"/>
+
+  <!-- Bottom-right -->
+  <line x1="50" y1="50" x2="77" y2="86" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="78" cy="88" r="5" fill="#1a1a1a"/>
+
+  <!-- Bottom -->
+  <line x1="50" y1="50" x2="50" y2="92" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="50" cy="94" r="5" fill="#1a1a1a"/>
+
+  <!-- Bottom-left -->
+  <line x1="50" y1="50" x2="23" y2="86" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="22" cy="88" r="5" fill="#1a1a1a"/>
+
+  <!-- Left-bottom -->
+  <line x1="50" y1="50" x2="10" y2="70" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="9" cy="72" r="5" fill="#1a1a1a"/>
+
+  <!-- Left -->
+  <line x1="50" y1="50" x2="8" y2="50" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="6" cy="50" r="5" fill="#1a1a1a"/>
+
+  <!-- Left-top -->
+  <line x1="50" y1="50" x2="10" y2="30" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="9" cy="28" r="5" fill="#1a1a1a"/>
+
+  <!-- Top-left -->
+  <line x1="50" y1="50" x2="23" y2="14" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="22" cy="12" r="5" fill="#1a1a1a"/>
+</svg>
